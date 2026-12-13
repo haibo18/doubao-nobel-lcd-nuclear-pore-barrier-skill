@@ -1,0 +1,5 @@
+name = "doubao-nobel-lcd-nuclear-pore-barrier-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
